@@ -42,7 +42,7 @@ Vegetation/
 
 - Recommended: download the dataset archive from **GitHub Releases** (or a Zenodo mirror if you create one).
 - After download, **extract** the archive; you should see the 11 folders listed above.
-
+- Download: GitHub Releases → v1.0.0 (ADLS_PV_IRT.zip)
 ### File integrity (recommended)
 
 For each released archive, provide a checksum (e.g., **SHA256**) in the Release notes, for example:
